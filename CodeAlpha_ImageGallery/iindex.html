@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="istyle.css">
+</head>
+<body>
+    <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="filterImages('cars')">Cars</button>
+  </div>
+    <div class="full-img" id="fullImgBox">
+        <img id="fullImg" src="">
+        <span id="closeBtn">&times;</span>
+    </div>
+    <div class="image">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.BsWfu3fGK3fnZfdzT1-PFgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"class="gallery-item nature">
+        <img src="https://t3.ftcdn.net/jpg/00/88/82/98/360_F_88829896_vCHeL2RazJgdydGyp5oDoTuRINvlnpqY.jpg"class="gallery-item nature">
+        <img src="https://img.freepik.com/premium-photo/sunset-mountains_288539-705.jpg"class="gallery-item nature">
+        <img src="https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg?cs=srgb&dl=pexels-stywo-1261728.jpg&fm=jpg" class="gallery-item nature">
+        <img src="https://wallpaperaccess.com/full/351571.jpg"class="gallery-item cars">
+        <img src="https://static.vecteezy.com/system/resources/previews/026/481/334/non_2x/the-world-of-classic-muscle-cars-with-this-captivating-4k-wallpaper-free-photo.jpg"class="gallery-item cars">
+        <img src="https://wallpaper-house.com/data/out/11/wallpaper2you_472601.jpg"class="gallery-item animals">
+        <img src="https://cdn.wallpapersafari.com/69/99/g9IFXP.jpg"class="gallery-item animals">
+        <img src="https://wallpapershome.com/images/pages/ico_h/14878.jpg"class="gallery-item animals">
+        <img src="https://wallpaperaccess.com/full/653973.jpg"class="gallery-item animals">
+    </div>
+  
+  <script src="iscript.js"></script>
+
+</body>
+</html>
